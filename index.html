@@ -461,7 +461,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
       </div>
       <div>
         <div class="sum" id="sum"></div>
-        <span class="mail">lauren0303@naver.com</span>
+        <span class="mail">lauren000303@gmail.com</span>
         <button class="copy" id="copy" type="button">문의 내용과 이메일 복사</button>
         <p style="margin-top:14px;font-size:14px">Instagram <a href="https://www.instagram.com/seodong_love/">@seodong_love</a> · 협업 제안은 이메일로 보내주세요.</p>
       </div>
@@ -542,7 +542,7 @@ render();
 
 $("copy").onclick=()=>{
   const catName=CATS.find(x=>x[0]===st.cat)[1], goalName=GOALS.find(x=>x[0]===st.goal)[1];
-  const t=`받는 사람: lauren0303@naver.com\n업종: ${catName}\n목표: ${goalName}\n희망 구성: ${PKNAME[st.goal]}\n브랜드/제품명: \n희망 일정: `;
+  const t=`받는 사람: lauren000303@gmail.com\n업종: ${catName}\n목표: ${goalName}\n희망 구성: ${PKNAME[st.goal]}\n브랜드/제품명: \n희망 일정: `;
   const b=$("copy"),o=b.textContent,done=()=>{b.textContent="복사됨";setTimeout(()=>b.textContent=o,1600)};
   const fb=()=>{const m=document.querySelector(".mail"),r=document.createRange();r.selectNodeContents(m);const s=getSelection();s.removeAllRanges();s.addRange(r)};
   if(navigator.clipboard)navigator.clipboard.writeText(t).then(done).catch(fb);else fb();
