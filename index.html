@@ -61,7 +61,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .tag b{display:block;font-size:15px}
 .tag::before{content:"";position:absolute;left:-7px;top:50%;width:12px;height:12px;border-radius:50%;background:var(--bg);border:1.5px solid var(--ink);transform:translateY(-50%)}
 
-.kpi{display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
 .kpi div{padding:20px 18px;border-right:1px dashed var(--line)}
 .kpi div:last-child{border-right:0}
 .kpi strong{display:block;font-size:clamp(24px,3vw,34px);font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
@@ -227,9 +227,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
   .hero,.planner,.foot .g{grid-template-columns:1fr}
   .pq{border-right:0;border-bottom:1.5px dashed var(--line)}
   .opts{grid-template-columns:1fr 1fr}
-  .kpi,.cases{grid-template-columns:repeat(2,1fr)}
-  .kpi div:nth-child(2){border-right:0}
-  .kpi div:nth-child(-n+2){border-bottom:1px dashed var(--line)}
+  .cases{grid-template-columns:repeat(2,1fr)}
+  .kpi div{padding:16px 10px}
   .steps{grid-template-columns:1fr 1fr}
   .steps li{border-bottom:1px dashed var(--line)}
   .pk,.channels{grid-template-columns:1fr 1fr}
@@ -309,10 +308,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
     </section>
 
     <div class="kpi">
-      <div><strong>8.7만</strong><small>인스타그램 팔로워</small></div>
+      <div><strong>8.6만</strong><small>인스타그램 팔로워</small></div>
       <div><strong>330만+</strong><small>30일 누적 조회수</small></div>
-      <div><strong>10만</strong><small>릴스 평균 조회 (최소 4만)</small></div>
-      <div><strong>8만</strong><small>피드 평균 조회 (최소 6만)</small></div>
+      <div><strong>5만</strong><small>릴스·피드 평균 조회수</small></div>
     </div>
 
     <section class="sec" id="channels">
@@ -320,7 +318,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
       <h2>한 번의 협업이 다섯 채널로 이어집니다</h2>
       <p class="lead">인스타그램 하나가 아니라 숏폼, 검색, 영상 채널을 함께 운영해요. 같은 경험을 채널에 맞게 다시 만들어서 노출 접점이 늘어납니다.</p>
       <div class="chs">
-        <a href="https://www.instagram.com/seodong_love/" class="main"><span class="mono">Main</span><b>Instagram</b><em>8.7만 팔로워 · 게시물 710</em><p>릴스 · 캐러셀 피드</p><small>짧고 선명한 실사용 경험과 빠른 확산</small></a>
+        <a href="https://www.instagram.com/seodong_love/" class="main"><span class="mono">Main</span><b>Instagram</b><em>8.6만 팔로워 · 게시물 744</em><p>릴스 · 캐러셀 피드</p><small>짧고 선명한 실사용 경험과 빠른 확산</small></a>
         <a href="https://m.blog.naver.com/lauren0303"><span class="mono">Search</span><b>Naver Blog</b><em>네이버 펫 인플루언서</em><p>상세 리뷰 · 정보성 글</p><small>검색으로 이어지는 구체적인 선택 정보</small></a>
         <a href="https://www.youtube.com/channel/UCnI1IyGQdFEa-CiePKRD2uA"><span class="mono">Story</span><b>YouTube</b><em>브이로그</em><p>브이로그 · 심층 콘텐츠</p><small>사용 맥락을 충분히 보여주는 이야기형 리뷰</small></a>
         <a href="https://vt.tiktok.com/ZSf989HkG/"><span class="mono">Short</span><b>TikTok</b><em>숏폼</em><p>숏폼 콘텐츠</p><small>추가 숏폼 도달 접점</small></a>
